@@ -38,7 +38,7 @@ class Server {
   void serve_client(int client_fd);
 
   std::uint16_t port_;
-  int listen_fd_ = -1;
+  [[maybe_unused]]int listen_fd_ = -1;
   std::atomic<bool> stopping_{false};
 };
 
