@@ -1,5 +1,14 @@
+# Build output never goes in Git: it's machine-specific and regenerable.
 build/
-.vscode/
-.cache/
+cmake-build-*/
 compile_commands.json
+.cache/
+*.o
+*.a
+# Editor clutter
+.vscode/
+.idea/
+*.swp
+.DS_Store
+# Persistence files the server will write later (v3)
 *.aof
